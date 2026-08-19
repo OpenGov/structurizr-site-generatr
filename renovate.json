@@ -1,8 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:base"
-  ],
+  "extends": ["config:base", "github>opengov/.github//renovate/v1.json"],
   "prHourlyLimit": 2,
   "prConcurrentLimit": 6,
   "packageRules": [
